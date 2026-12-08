@@ -1,83 +1,83 @@
-# Испорченный телефон для алгоритмов
+# Chinese Whispers for Algorithms
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Python 3.14](https://img.shields.io/badge/Python-3.14-3776AB?logo=python&logoColor=white)
 
-Портрет 200 раз проходит через JPEG-сжатие, 8-цветную палитру, векторизацию, «распознавание» и обратную отрисовку. Каждый этап выбрасывает то, что считает неважным; в цикле потери складываются, и через сотню кругов остаётся только аттрактор всего конвейера.
+A portrait makes 200 trips through JPEG compression, an 8-color palette, vectorization, "recognition", and flat redraw. Each stage drops what it considers unimportant; in a loop those losses compound, and after a hundred rounds only the pipeline's attractor is left.
 
-![Анимация: портрет за 200 кругов превращается в плоские цветовые пятна](output/preview.gif)
+![Animation: a portrait turns into flat color blobs over 200 rounds](output/preview.gif)
 
-## Коротко
+## At a glance
 
 | | |
 |---|---|
-| Вход | 384×384, фото Грейс Хоппер (public domain) |
-| Один круг | JPEG q35 → 8 цветов → контуры → примитивы → плоская заливка |
-| Выход | 200 кадров, MP4, GIF, контактный лист, разбор стадий, метрики |
-| Финал | 43 фигуры, 8.0 КБ JPEG, 2.09 бита энтропии палитры |
-| Сходимость | визуально к ~150-му кругу; средний дрейф 0.007 на 200-м |
-| Время | ~43 секунды на 200 кругов |
+| Input | 384×384 Grace Hopper portrait (public domain) |
+| One round | JPEG q35 → 8 colors → contours → primitives → flat fill |
+| Output | 200 frames, MP4, GIF, contact sheet, stage breakdown, metrics |
+| Final | 43 shapes, 8.0 KB JPEG, 2.09 bits of palette entropy |
+| Convergence | visually by ~round 150; mean drift 0.007 at round 200 |
+| Runtime | ~43 seconds for 200 rounds |
 
-## Что видно
+## What you are looking at
 
-### Seed и финал
+### Seed vs final
 
-![Сравнение исходного портрета и кадра 200: лицо и флаг остаются плоскими массами, детали исчезают](output/seed_vs_final.png)
+![Comparison of the original portrait and frame 200: the face and flag survive as flat masses while the details disappear](output/seed_vs_final.png)
 
-Лицо и раскладка флага переживают цикл как плоские цветовые массы. Очки, звёзды на флаге и знак на фуражке не переживают: они меньше бюджета внимания и не ложатся в палитру.
+The face and the flag's layout survive the loop as flat color masses. The glasses, the stars on the flag, and the cap insignia do not: they are smaller than the attention budget and do not fit the palette.
 
-### Что умирает первым
+### What dies first
 
-![Один кроп через круги 0, 3, 10, 25, 50, 100, 200: очки превращаются в пятна, затем в две тёмные щели](output/detail_strip.png)
+![The same crop at rounds 0, 3, 10, 25, 50, 100, and 200: the glasses turn into blobs, then into two dark slits](output/detail_strip.png)
 
-Один и тот же кроп. К 3-му кругу очки становятся многоугольниками, к 10-му — пятнами, к 25-му от них остаются две тёмные щели. Дальше меняется только геометрия крупных областей.
+The same crop throughout. By round 3 the glasses are polygons, by round 10 they are blobs, and by round 25 only two dark slits remain. After that, only the geometry of the large regions changes.
 
-### Один круг по стадиям
+### One round, stage by stage
 
-![Вход, JPEG, 8 цветов, 228 полигонов, 100 узнанных фигур](output/pipeline_stages.png)
+![Input, JPEG, 8 colors, 228 polygons, 100 recognized shapes](output/pipeline_stages.png)
 
-JPEG почти неотличим от входа. Палитра убирает оттенки. Векторизатор находит 228 полигонов, бюджет оставляет 100 — вместе со 128 отброшенными исчезают очки, звёзды и знак на фуражке.
+JPEG is nearly indistinguishable from the input. The palette strips the shades. The vectorizer finds 228 polygons and the budget keeps 100; the 128 dropped polygons take the glasses, the stars, and the cap insignia with them.
 
-### Эволюция
+### Evolution
 
-![Контактный лист: seed и кадры 1, 2, 3, 5, 8, 12, 18, 25, 35, 50, 75, 100, 150, 200](output/contact_sheet.png)
+![Contact sheet: seed and frames 1, 2, 3, 5, 8, 12, 18, 25, 35, 50, 75, 100, 150, 200](output/contact_sheet.png)
 
-### Метрики
+### Metrics
 
-![Графики: JPEG-байты, энтропия палитры, плотность краёв и число фигур по кругам](output/metrics.png)
+![Plots of JPEG bytes, palette entropy, edge density, and shape count over the rounds](output/metrics.png)
 
-| Метрика | Seed | Круг 200 |
+| Metric | Seed | Round 200 |
 |---|---|---|
-| JPEG-байт при q=35 | 11 607 | 8 024 |
-| Энтропия палитры, бит | 2.961 | 2.087 |
-| Плотность краёв | 0.0652 | 0.0372 |
-| Фигур сохранено | — | 43 |
-| Средний дрейф к прошлому кадру | — | 0.007 |
+| JPEG bytes at q=35 | 11,607 | 8,024 |
+| Palette entropy, bits | 2.961 | 2.087 |
+| Edge density | 0.0652 | 0.0372 |
+| Shapes kept | — | 43 |
+| Mean drift from the previous frame | — | 0.007 |
 
-Финальный словарь: 40 polygon, 2 quad, 1 triangle. Дрейф падает ниже 0.02 к ~170-му кругу: композиция почти неподвижна, хотя мелкие изменения продолжаются.
+Final vocabulary: 40 polygons, 2 quads, 1 triangle. Drift falls below 0.02 around round 170: the composition is almost motionless, although small changes continue.
 
-## Как устроен круг
+## How a round works
 
-| Этап | Что делает | Что сохраняет | Что теряет |
+| Stage | What it does | Keeps | Loses |
 |---|---|---|---|
-| JPEG, q=35 | DCT-квантование, 4:2:0 | низкие частоты, крупные градиенты | высокие частоты, мелкую текстуру |
-| Палитра, 8 цветов | пиксель → ближайший цвет из палитры seed'а | восемь цветов | остальные оттенки, плавные переходы |
-| Векторизация | контуры (`find_contours`) → упрощение (`approximate_polygon`) | длинные границы, крупные области | пиксельную сетку, шум, мелкие контуры |
-| Распознавание | классификация в словарь circle / rectangle / triangle / quad / polygon; круги и почти-прямоугольники заменяются каноническими | примитивы, которые знает словарь | всё, что не подходит под примитив, остаётся generic-полигоном |
-| Бюджет внимания | топ-100 фигур по площади | крупные пятна | мелкие детали целиком |
-| Отрисовка | плоская заливка, 2× supersampling | цвет и силуэт | текстуру, свет, тени |
+| JPEG, q=35 | DCT quantization, 4:2:0 | low frequencies, large gradients | high frequencies, fine texture |
+| Palette, 8 colors | maps each pixel to the nearest seed color | eight colors | every other shade, smooth transitions |
+| Vectorization | contours (`find_contours`) → simplification (`approximate_polygon`) | long boundaries, large regions | the pixel grid, noise, small contours |
+| Recognition | classifies into circle / rectangle / triangle / quad / polygon; circles and near-rectangles are replaced by canonical primitives | the primitives its vocabulary knows | anything that does not fit a primitive stays a generic polygon |
+| Attention budget | top 100 shapes by area | large blobs | every small detail |
+| Render | flat fill, 2× supersampling | color and silhouette | texture, light, shadow |
 
-Порядок в коде: `render → JPEG → quantize → vectorize → classify → render`. Кадр каждого круга — вход следующего.
+The order in code is `render → JPEG → quantize → vectorize → classify → render`. Each round's frame is the next round's input.
 
-Почему классика, а не ML: детерминированно, объяснимо по стадиям, сотни кругов за секунды. Генеративная модель дала бы коллапс в свои приоры, а не в bias конкретных алгоритмов.
+Why classical algorithms instead of ML: deterministic, explainable stage by stage, and hundreds of rounds in seconds. A generative model would collapse to its own priors, not to the bias of these specific algorithms.
 
-### Стек
+### Stack
 
-Python 3.14.9, Pillow 13.0.0, numpy 2.5.5, scikit-image 0.26.0, scipy 1.18.1, matplotlib 3.11.2. Версии зафиксированы в `requirements.txt`. `ffmpeg` 9.0.2 — системный, нужен для MP4 и GIF.
+Python 3.14.9, Pillow 13.0.0, numpy 2.5.5, scikit-image 0.26.0, scipy 1.18.1, matplotlib 3.11.2. Pinned in `requirements.txt`. `ffmpeg` 9.0.2 is a system dependency used for MP4 and GIF output.
 
-## Быстрый старт
+## Quick start
 
-Проверено локально на Python 3.14.9, Linux. Другие варианты установки не проверялись.
+Tested locally on Linux with Python 3.14.9. No other install path has been verified.
 
 ```bash
 python3 -m venv .venv
@@ -86,85 +86,85 @@ pip install -r requirements.txt
 python main.py
 ```
 
-Полный прогон занимает около 43 секунд и пишет в `output/`. Нужен системный `ffmpeg`; без него используйте `--no-video --no-gif`.
+The full run takes about 43 seconds on the author's machine and writes to `output/`. It requires system `ffmpeg`; without it, use `--no-video --no-gif`.
 
-Любая картинка вместо seed'а:
+Any image instead of the bundled seed:
 
 ```bash
 python main.py --seed path/to/image.jpg --out runs/my-image
 ```
 
-Изображение центрируется в квадрат и масштабируется до `--size`.
+The image is center-cropped to a square and resized to `--size`.
 
-### Выходные файлы
+### Output files
 
-| Файл | Что это |
+| File | What it is |
 |---|---|
-| `output/seed.png` | подготовленный seed |
-| `output/frames/0001.png … 0200.png` | каждый круг (не коммитятся) |
-| `output/video.mp4` | 200 кадров, 12 fps, 16.7 с |
-| `output/preview.gif` | лёгкое превью для README, 256 px |
-| `output/seed_vs_final.png` | seed и финал рядом |
-| `output/detail_strip.png` | один кроп через ключевые круги |
-| `output/contact_sheet.png` | лог-сетка кругов |
-| `output/pipeline_stages.png` | один круг по стадиям |
-| `output/metrics.png`, `output/metrics.json` | метрики по кругам |
-| `output/final.png`, `output/summary.txt` | финал и сводка |
+| `output/seed.png` | prepared seed |
+| `output/frames/0001.png … 0200.png` | one file per round (not committed) |
+| `output/video.mp4` | 200 frames, 12 fps, 16.7 s |
+| `output/preview.gif` | lightweight README preview, 256 px |
+| `output/seed_vs_final.png` | seed and final side by side |
+| `output/detail_strip.png` | one crop across key rounds |
+| `output/contact_sheet.png` | log-spaced grid of rounds |
+| `output/pipeline_stages.png` | one round broken down by stage |
+| `output/metrics.png`, `output/metrics.json` | per-round metrics |
+| `output/final.png`, `output/summary.txt` | final frame and summary |
 
-### Параметры
+### Options
 
-| Флаг | По умолчанию | Влияние |
+| Flag | Default | Effect |
 |---|---|---|
-| `--rounds` | 200 | длина цикла |
-| `--size` | 384 | разрешение; больше — дольше и детальнее |
-| `--quality` | 35 | агрессивность JPEG |
-| `--colors` | 8 | размер палитры |
-| `--top-shapes` | 100 | бюджет внимания |
-| `--simplify` | 1.8 | допуск упрощения полигонов, px |
-| `--min-area` | 14 | минимальная площадь контура, px² |
-| `--stage-round` | 1 | какой круг разбирать в `pipeline_stages.png` |
-| `--early-stop` | выкл. | остановиться при дрейфе < 0.05 двадцать кругов подряд |
-| `--no-video` | выкл. | не вызывать ffmpeg для MP4 |
-| `--no-gif` | выкл. | не собирать `preview.gif` |
+| `--rounds` | 200 | loop length |
+| `--size` | 384 | resolution; larger means slower and more detailed |
+| `--quality` | 35 | JPEG aggressiveness |
+| `--colors` | 8 | palette size |
+| `--top-shapes` | 100 | attention budget |
+| `--simplify` | 1.8 | polygon simplification tolerance, px |
+| `--min-area` | 14 | minimum contour area, px² |
+| `--stage-round` | 1 | which round is broken down in `pipeline_stages.png` |
+| `--early-stop` | off | stop when drift stays below 0.05 for 20 rounds |
+| `--no-video` | off | skip the MP4 render |
+| `--no-gif` | off | skip `preview.gif` |
 
-## Проверка
+## Verification
 
-Отдельного набора тестов нет: это визуальный эксперимент, а не библиотека. Дымовой прогон:
+There is no test suite: this is a visual experiment, not a library. Smoke run:
 
 ```bash
 python main.py --rounds 3 --out /tmp/whispers-smoke --no-video --no-gif
 ```
 
-Ожидаемо: три кадра в `frames/`, `contact_sheet.png`, `pipeline_stages.png`, `seed_vs_final.png`, `detail_strip.png`, `metrics.png`, `metrics.json`, `summary.txt`, код возврата 0. Полный прогон на 200 кругов — основная проверка результата.
+Expected: three frames in `frames/`, plus `contact_sheet.png`, `pipeline_stages.png`, `seed_vs_final.png`, `detail_strip.png`, `metrics.png`, `metrics.json`, and `summary.txt`; exit code 0. The full 200-round run is the real verification.
 
-## Ограничения
+## Limitations
 
-- **«Распознавание» — не ML.** Это геометрический словарь и пороги. Круги и прямоугольники почти не срабатывают: в финальном кадре их нет, есть 40 generic-полигонов. Основной вклад в аттрактор дают палитра, бюджет площади и JPEG, а не распознавание примитивов. Это честный результат текущих порогов, а не баг.
-- **Палитра фиксируется по seed'у.** Цвета, которых не было в исходнике, не появятся никогда.
-- **Сходимость визуальная.** Дрейф 0.007 на 200-м круге означает почти неподвижную композицию, но не математически доказанную неподвижную точку.
-- **Один seed и никакой семантики.** Пайплайн не знает, что на картинке лицо; «важность» здесь геометрическая и колориметрическая.
-- **Только локальный запуск.** Нет Docker, пакета, веб-версии и живого демо.
-- **Нет тестов.** Верификация — дымовой прогон и просмотр артефактов.
+- **"Recognition" is not ML.** It is a geometric vocabulary with thresholds. Circles and rectangles almost never fire: the final frame has none, only 40 generic polygons. Most of the attractor comes from palette snapping, the area budget, and JPEG, not from primitive fitting. That is the honest result of the current thresholds, not a bug.
+- **The palette is frozen from the seed.** Colors absent from the input can never appear.
+- **Convergence is visual.** A drift of 0.007 at round 200 means an almost motionless composition, not a mathematically proven fixed point.
+- **One seed, no semantics.** The pipeline does not know it is looking at a face; "importance" here is geometric and colorimetric.
+- **Local only.** No Docker, package, web demo, or live version.
+- **No tests.** Verification is the smoke run plus inspecting the artifacts.
 
-Следующий очевидный эксперимент — ослабить пороги распознавания (circle ≥ 0.75, rectangle ratio < 1.12), урезать палитру или бюджет и посмотреть, изменится ли аттрактор. Это записано в `IMPROVEMENTS.md`.
+The obvious next experiment is loosening the recognition thresholds (circle ≥ 0.75, rectangle ratio < 1.12) or shrinking the palette/attention budget to see whether the attractor changes. This is recorded in `IMPROVEMENTS.md`.
 
-## Лицензия
+## License
 
-Код распространяется по [MIT License](LICENSE), Copyright (c) 2026 dimassaa.
+Code is released under the [MIT License](LICENSE), Copyright (c) 2026 dimassaa.
 
-Изображение-seed лицензией кода не покрывается: это public domain.
+The seed image is not covered by the code license; it is public domain.
 
-## Данные
+## Data
 
-Seed: Грейс Хоппер, фото ВМС США, public domain, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GraceHopper2.jpg). Использован центральный квадратный кроп 1300×1300 из оригинала 2401×1526.
+Seed: Grace Hopper, U.S. Navy photograph, public domain, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GraceHopper2.jpg). Center square crop 1300×1300 from the 2401×1526 original.
 
-## Структура
+## Project structure
 
 ```text
-main.py            весь пайплайн, метрики и визуализации
-assets/seed.png    seed в 512×512
-output/            артефакты прогона по умолчанию
-requirements.txt   зафиксированные версии Python-зависимостей
-IMPROVEMENTS.md    решения, находки, риски
+main.py            pipeline, metrics, and visualizations
+assets/seed.png    seed at 512×512
+output/            artifacts from the default run
+requirements.txt   pinned Python dependencies
+IMPROVEMENTS.md    decisions, findings, risks
 LICENSE            MIT
 ```
