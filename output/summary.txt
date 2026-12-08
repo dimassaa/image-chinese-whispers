@@ -1,0 +1,10 @@
+rounds run: 200 (requested 200)
+early stop: disabled
+final mean abs drift: 0.007
+final JPEG bytes: 8024 (seed: 11607)
+final palette entropy: 2.087 bits (seed: 2.961)
+final edge density: 0.0372 (seed: 0.0652)
+final shapes: 43 {'polygon': 40, 'quad': 2, 'triangle': 1}
+video: yes
+gif: yes
+elapsed: 42.7s

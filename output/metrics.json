@@ -1,0 +1,3080 @@
+{
+  "config": {
+    "seed": "assets/seed.png",
+    "size": 384,
+    "quality": 35,
+    "colors": 8,
+    "top_shapes": 100,
+    "simplify": 1.8,
+    "min_area": 14.0,
+    "rounds_requested": 200
+  },
+  "palette": [
+    [
+      227.5,
+      218.9,
+      212.1
+    ],
+    [
+      184.8,
+      137.8,
+      114.5
+    ],
+    [
+      157.4,
+      109.5,
+      76.5
+    ],
+    [
+      126.5,
+      80.6,
+      41.0
+    ],
+    [
+      143.5,
+      6.2,
+      15.2
+    ],
+    [
+      47.7,
+      38.8,
+      41.4
+    ],
+    [
+      19.5,
+      22.6,
+      75.5
+    ],
+    [
+      8.2,
+      6.0,
+      12.2
+    ]
+  ],
+  "stopped_at": null,
+  "rounds": [
+    {
+      "round": 0,
+      "jpeg_bytes": 11607,
+      "entropy": 2.961,
+      "active_colors": 8,
+      "edge_density": 0.0652,
+      "shapes": null,
+      "vocabulary": {},
+      "mad": 0.0
+    },
+    {
+      "jpeg_bytes": 11607,
+      "entropy": 2.919,
+      "active_colors": 8,
+      "edge_density": 0.0658,
+      "shapes": 100,
+      "vocabulary": {
+        "polygon": 95,
+        "quad": 5
+      },
+      "mad": 13.637,
+      "round": 1,
+      "dropped": 128
+    },
+    {
+      "jpeg_bytes": 11720,
+      "entropy": 2.901,
+      "active_colors": 8,
+      "edge_density": 0.0671,
+      "shapes": 100,
+      "vocabulary": {
+        "polygon": 89,
+        "triangle": 4,
+        "quad": 7
+      },
+      "mad": 3.563,
+      "round": 2,
+      "dropped": 27
+    },
+    {
+      "jpeg_bytes": 11642,
+      "entropy": 2.877,
+      "active_colors": 8,
+      "edge_density": 0.0667,
+      "shapes": 100,
+      "vocabulary": {
+        "polygon": 95,
+        "triangle": 1,
+        "quad": 4
+      },
+      "mad": 3.036,
+      "round": 3,
+      "dropped": 22
+    },
+    {
+      "jpeg_bytes": 11582,
+      "entropy": 2.862,
+      "active_colors": 8,
+      "edge_density": 0.0679,
+      "shapes": 100,
+      "vocabulary": {
+        "polygon": 88,
+        "quad": 10,
+        "triangle": 2
+      },
+      "mad": 2.628,
+      "round": 4,
+      "dropped": 7
+    },
+    {
+      "jpeg_bytes": 11568,
+      "entropy": 2.844,
+      "active_colors": 8,
+      "edge_density": 0.0668,
+      "shapes": 100,
+      "vocabulary": {
+        "polygon": 83,
+        "quad": 11,
+        "rectangle": 1,
+        "triangle": 5
+      },
+      "mad": 2.626,
+      "round": 5,
+      "dropped": 18
+    },
+    {
+      "jpeg_bytes": 11542,
+      "entropy": 2.825,
+      "active_colors": 8,
+      "edge_density": 0.0639,
+      "shapes": 100,
+      "vocabulary": {
+        "polygon": 88,
+        "triangle": 7,
+        "quad": 5
+      },
+      "mad": 2.56,
+      "round": 6,
+      "dropped": 11
+    },
+    {
+      "jpeg_bytes": 11277,
+      "entropy": 2.804,
+      "active_colors": 8,
+      "edge_density": 0.0636,
+      "shapes": 100,
+      "vocabulary": {
+        "polygon": 83,
+        "triangle": 6,
+        "quad": 11
+      },
+      "mad": 2.251,
+      "round": 7,
+      "dropped": 6
+    },
+    {
+      "jpeg_bytes": 11323,
+      "entropy": 2.787,
+      "active_colors": 8,
+      "edge_density": 0.063,
+      "shapes": 100,
+      "vocabulary": {
+        "polygon": 86,
+        "quad": 9,
+        "triangle": 5
+      },
+      "mad": 2.109,
+      "round": 8,
+      "dropped": 7
+    },
+    {
+      "jpeg_bytes": 11206,
+      "entropy": 2.769,
+      "active_colors": 8,
+      "edge_density": 0.0628,
+      "shapes": 100,
+      "vocabulary": {
+        "polygon": 80,
+        "quad": 14,
+        "triangle": 6
+      },
+      "mad": 2.027,
+      "round": 9,
+      "dropped": 7
+    },
+    {
+      "jpeg_bytes": 11126,
+      "entropy": 2.75,
+      "active_colors": 8,
+      "edge_density": 0.0632,
+      "shapes": 100,
+      "vocabulary": {
+        "polygon": 84,
+        "quad": 9,
+        "triangle": 6,
+        "rectangle": 1
+      },
+      "mad": 2.095,
+      "round": 10,
+      "dropped": 2
+    },
+    {
+      "jpeg_bytes": 11038,
+      "entropy": 2.696,
+      "active_colors": 8,
+      "edge_density": 0.0609,
+      "shapes": 98,
+      "vocabulary": {
+        "polygon": 84,
+        "quad": 9,
+        "triangle": 4,
+        "rectangle": 1
+      },
+      "mad": 2.55,
+      "round": 11,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 10713,
+      "entropy": 2.676,
+      "active_colors": 8,
+      "edge_density": 0.0626,
+      "shapes": 93,
+      "vocabulary": {
+        "polygon": 77,
+        "quad": 9,
+        "circle": 1,
+        "triangle": 6
+      },
+      "mad": 1.955,
+      "round": 12,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 10854,
+      "entropy": 2.577,
+      "active_colors": 8,
+      "edge_density": 0.0593,
+      "shapes": 92,
+      "vocabulary": {
+        "polygon": 77,
+        "quad": 8,
+        "circle": 2,
+        "triangle": 5
+      },
+      "mad": 2.784,
+      "round": 13,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 10707,
+      "entropy": 2.554,
+      "active_colors": 8,
+      "edge_density": 0.059,
+      "shapes": 98,
+      "vocabulary": {
+        "polygon": 78,
+        "circle": 2,
+        "quad": 10,
+        "triangle": 8
+      },
+      "mad": 1.61,
+      "round": 14,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 10691,
+      "entropy": 2.51,
+      "active_colors": 8,
+      "edge_density": 0.0592,
+      "shapes": 96,
+      "vocabulary": {
+        "polygon": 73,
+        "circle": 2,
+        "quad": 12,
+        "triangle": 9
+      },
+      "mad": 1.87,
+      "round": 15,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 10583,
+      "entropy": 2.488,
+      "active_colors": 8,
+      "edge_density": 0.0584,
+      "shapes": 92,
+      "vocabulary": {
+        "polygon": 72,
+        "circle": 2,
+        "quad": 10,
+        "triangle": 8
+      },
+      "mad": 1.475,
+      "round": 16,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 10506,
+      "entropy": 2.458,
+      "active_colors": 8,
+      "edge_density": 0.0585,
+      "shapes": 91,
+      "vocabulary": {
+        "polygon": 73,
+        "circle": 1,
+        "quad": 10,
+        "triangle": 7
+      },
+      "mad": 1.54,
+      "round": 17,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 10297,
+      "entropy": 2.434,
+      "active_colors": 8,
+      "edge_density": 0.0573,
+      "shapes": 82,
+      "vocabulary": {
+        "polygon": 64,
+        "quad": 13,
+        "circle": 2,
+        "triangle": 3
+      },
+      "mad": 1.445,
+      "round": 18,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 10271,
+      "entropy": 2.413,
+      "active_colors": 8,
+      "edge_density": 0.0564,
+      "shapes": 79,
+      "vocabulary": {
+        "polygon": 64,
+        "quad": 11,
+        "circle": 1,
+        "triangle": 3
+      },
+      "mad": 1.233,
+      "round": 19,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 10212,
+      "entropy": 2.395,
+      "active_colors": 8,
+      "edge_density": 0.0557,
+      "shapes": 81,
+      "vocabulary": {
+        "polygon": 65,
+        "quad": 13,
+        "circle": 1,
+        "triangle": 2
+      },
+      "mad": 1.205,
+      "round": 20,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 10125,
+      "entropy": 2.378,
+      "active_colors": 8,
+      "edge_density": 0.0543,
+      "shapes": 81,
+      "vocabulary": {
+        "polygon": 67,
+        "quad": 10,
+        "circle": 1,
+        "triangle": 3
+      },
+      "mad": 1.193,
+      "round": 21,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 9903,
+      "entropy": 2.365,
+      "active_colors": 8,
+      "edge_density": 0.0528,
+      "shapes": 78,
+      "vocabulary": {
+        "polygon": 63,
+        "quad": 10,
+        "triangle": 4,
+        "rectangle": 1
+      },
+      "mad": 1.073,
+      "round": 22,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 9790,
+      "entropy": 2.351,
+      "active_colors": 8,
+      "edge_density": 0.0518,
+      "shapes": 80,
+      "vocabulary": {
+        "polygon": 63,
+        "quad": 9,
+        "circle": 1,
+        "triangle": 6,
+        "rectangle": 1
+      },
+      "mad": 1.038,
+      "round": 23,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 9713,
+      "entropy": 2.346,
+      "active_colors": 8,
+      "edge_density": 0.0511,
+      "shapes": 81,
+      "vocabulary": {
+        "polygon": 65,
+        "quad": 11,
+        "triangle": 5
+      },
+      "mad": 1.103,
+      "round": 24,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 9584,
+      "entropy": 2.334,
+      "active_colors": 8,
+      "edge_density": 0.0505,
+      "shapes": 75,
+      "vocabulary": {
+        "polygon": 59,
+        "quad": 9,
+        "triangle": 7
+      },
+      "mad": 0.93,
+      "round": 25,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 9626,
+      "entropy": 2.324,
+      "active_colors": 8,
+      "edge_density": 0.05,
+      "shapes": 69,
+      "vocabulary": {
+        "polygon": 57,
+        "quad": 11,
+        "triangle": 1
+      },
+      "mad": 0.859,
+      "round": 26,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 9595,
+      "entropy": 2.314,
+      "active_colors": 8,
+      "edge_density": 0.0493,
+      "shapes": 69,
+      "vocabulary": {
+        "polygon": 58,
+        "quad": 8,
+        "triangle": 3
+      },
+      "mad": 0.833,
+      "round": 27,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 9504,
+      "entropy": 2.306,
+      "active_colors": 8,
+      "edge_density": 0.0487,
+      "shapes": 70,
+      "vocabulary": {
+        "polygon": 56,
+        "quad": 8,
+        "triangle": 6
+      },
+      "mad": 0.774,
+      "round": 28,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 9468,
+      "entropy": 2.274,
+      "active_colors": 8,
+      "edge_density": 0.0476,
+      "shapes": 68,
+      "vocabulary": {
+        "polygon": 58,
+        "quad": 6,
+        "triangle": 4
+      },
+      "mad": 0.861,
+      "round": 29,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 9292,
+      "entropy": 2.262,
+      "active_colors": 8,
+      "edge_density": 0.0473,
+      "shapes": 61,
+      "vocabulary": {
+        "polygon": 50,
+        "quad": 6,
+        "triangle": 5
+      },
+      "mad": 0.685,
+      "round": 30,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 9202,
+      "entropy": 2.255,
+      "active_colors": 8,
+      "edge_density": 0.0467,
+      "shapes": 60,
+      "vocabulary": {
+        "polygon": 51,
+        "quad": 6,
+        "rectangle": 1,
+        "triangle": 2
+      },
+      "mad": 0.607,
+      "round": 31,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 9123,
+      "entropy": 2.247,
+      "active_colors": 8,
+      "edge_density": 0.0463,
+      "shapes": 58,
+      "vocabulary": {
+        "polygon": 51,
+        "quad": 6,
+        "rectangle": 1
+      },
+      "mad": 0.523,
+      "round": 32,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 9088,
+      "entropy": 2.241,
+      "active_colors": 8,
+      "edge_density": 0.0459,
+      "shapes": 58,
+      "vocabulary": {
+        "polygon": 49,
+        "quad": 7,
+        "rectangle": 1,
+        "triangle": 1
+      },
+      "mad": 0.471,
+      "round": 33,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 9076,
+      "entropy": 2.232,
+      "active_colors": 8,
+      "edge_density": 0.0456,
+      "shapes": 56,
+      "vocabulary": {
+        "polygon": 47,
+        "quad": 9
+      },
+      "mad": 0.478,
+      "round": 34,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 9068,
+      "entropy": 2.226,
+      "active_colors": 8,
+      "edge_density": 0.0455,
+      "shapes": 60,
+      "vocabulary": {
+        "polygon": 47,
+        "quad": 10,
+        "triangle": 3
+      },
+      "mad": 0.455,
+      "round": 35,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 9000,
+      "entropy": 2.222,
+      "active_colors": 7,
+      "edge_density": 0.0444,
+      "shapes": 58,
+      "vocabulary": {
+        "polygon": 46,
+        "quad": 9,
+        "triangle": 3
+      },
+      "mad": 0.507,
+      "round": 36,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8934,
+      "entropy": 2.216,
+      "active_colors": 7,
+      "edge_density": 0.0441,
+      "shapes": 59,
+      "vocabulary": {
+        "polygon": 51,
+        "quad": 5,
+        "rectangle": 1,
+        "triangle": 2
+      },
+      "mad": 0.441,
+      "round": 37,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8894,
+      "entropy": 2.214,
+      "active_colors": 7,
+      "edge_density": 0.0439,
+      "shapes": 61,
+      "vocabulary": {
+        "polygon": 49,
+        "quad": 10,
+        "rectangle": 1,
+        "triangle": 1
+      },
+      "mad": 0.54,
+      "round": 38,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8828,
+      "entropy": 2.209,
+      "active_colors": 7,
+      "edge_density": 0.0442,
+      "shapes": 56,
+      "vocabulary": {
+        "polygon": 47,
+        "quad": 7,
+        "triangle": 2
+      },
+      "mad": 0.473,
+      "round": 39,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8862,
+      "entropy": 2.205,
+      "active_colors": 7,
+      "edge_density": 0.0431,
+      "shapes": 55,
+      "vocabulary": {
+        "polygon": 45,
+        "quad": 9,
+        "triangle": 1
+      },
+      "mad": 0.428,
+      "round": 40,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8718,
+      "entropy": 2.204,
+      "active_colors": 7,
+      "edge_density": 0.043,
+      "shapes": 54,
+      "vocabulary": {
+        "polygon": 46,
+        "quad": 6,
+        "triangle": 2
+      },
+      "mad": 0.397,
+      "round": 41,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8713,
+      "entropy": 2.201,
+      "active_colors": 7,
+      "edge_density": 0.0434,
+      "shapes": 55,
+      "vocabulary": {
+        "polygon": 47,
+        "quad": 6,
+        "triangle": 2
+      },
+      "mad": 0.401,
+      "round": 42,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8698,
+      "entropy": 2.2,
+      "active_colors": 7,
+      "edge_density": 0.0429,
+      "shapes": 53,
+      "vocabulary": {
+        "polygon": 46,
+        "quad": 5,
+        "triangle": 2
+      },
+      "mad": 0.396,
+      "round": 43,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8691,
+      "entropy": 2.199,
+      "active_colors": 7,
+      "edge_density": 0.0432,
+      "shapes": 51,
+      "vocabulary": {
+        "polygon": 44,
+        "quad": 5,
+        "triangle": 2
+      },
+      "mad": 0.425,
+      "round": 44,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8732,
+      "entropy": 2.194,
+      "active_colors": 7,
+      "edge_density": 0.0425,
+      "shapes": 50,
+      "vocabulary": {
+        "polygon": 44,
+        "quad": 6
+      },
+      "mad": 0.389,
+      "round": 45,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8664,
+      "entropy": 2.193,
+      "active_colors": 7,
+      "edge_density": 0.0427,
+      "shapes": 51,
+      "vocabulary": {
+        "polygon": 46,
+        "quad": 5
+      },
+      "mad": 0.302,
+      "round": 46,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8661,
+      "entropy": 2.19,
+      "active_colors": 7,
+      "edge_density": 0.0429,
+      "shapes": 51,
+      "vocabulary": {
+        "polygon": 45,
+        "quad": 6
+      },
+      "mad": 0.324,
+      "round": 47,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8641,
+      "entropy": 2.187,
+      "active_colors": 7,
+      "edge_density": 0.0424,
+      "shapes": 50,
+      "vocabulary": {
+        "polygon": 46,
+        "quad": 4
+      },
+      "mad": 0.31,
+      "round": 48,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8659,
+      "entropy": 2.184,
+      "active_colors": 7,
+      "edge_density": 0.0426,
+      "shapes": 50,
+      "vocabulary": {
+        "polygon": 46,
+        "quad": 4
+      },
+      "mad": 0.308,
+      "round": 49,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8643,
+      "entropy": 2.183,
+      "active_colors": 7,
+      "edge_density": 0.0421,
+      "shapes": 50,
+      "vocabulary": {
+        "polygon": 46,
+        "quad": 4
+      },
+      "mad": 0.278,
+      "round": 50,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8605,
+      "entropy": 2.18,
+      "active_colors": 7,
+      "edge_density": 0.0419,
+      "shapes": 50,
+      "vocabulary": {
+        "polygon": 44,
+        "quad": 5,
+        "triangle": 1
+      },
+      "mad": 0.289,
+      "round": 51,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8611,
+      "entropy": 2.177,
+      "active_colors": 7,
+      "edge_density": 0.0419,
+      "shapes": 50,
+      "vocabulary": {
+        "polygon": 44,
+        "quad": 5,
+        "rectangle": 1
+      },
+      "mad": 0.311,
+      "round": 52,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8601,
+      "entropy": 2.175,
+      "active_colors": 7,
+      "edge_density": 0.0417,
+      "shapes": 52,
+      "vocabulary": {
+        "polygon": 46,
+        "quad": 5,
+        "triangle": 1
+      },
+      "mad": 0.303,
+      "round": 53,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8549,
+      "entropy": 2.172,
+      "active_colors": 7,
+      "edge_density": 0.0416,
+      "shapes": 54,
+      "vocabulary": {
+        "polygon": 46,
+        "quad": 5,
+        "triangle": 3
+      },
+      "mad": 0.281,
+      "round": 54,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8549,
+      "entropy": 2.169,
+      "active_colors": 7,
+      "edge_density": 0.0414,
+      "shapes": 51,
+      "vocabulary": {
+        "polygon": 46,
+        "quad": 5
+      },
+      "mad": 0.261,
+      "round": 55,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8541,
+      "entropy": 2.164,
+      "active_colors": 7,
+      "edge_density": 0.0416,
+      "shapes": 52,
+      "vocabulary": {
+        "polygon": 46,
+        "quad": 5,
+        "triangle": 1
+      },
+      "mad": 0.357,
+      "round": 56,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8537,
+      "entropy": 2.162,
+      "active_colors": 7,
+      "edge_density": 0.0412,
+      "shapes": 50,
+      "vocabulary": {
+        "polygon": 43,
+        "circle": 1,
+        "quad": 5,
+        "triangle": 1
+      },
+      "mad": 0.271,
+      "round": 57,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8526,
+      "entropy": 2.159,
+      "active_colors": 7,
+      "edge_density": 0.041,
+      "shapes": 49,
+      "vocabulary": {
+        "polygon": 44,
+        "quad": 4,
+        "triangle": 1
+      },
+      "mad": 0.221,
+      "round": 58,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8462,
+      "entropy": 2.16,
+      "active_colors": 7,
+      "edge_density": 0.0409,
+      "shapes": 49,
+      "vocabulary": {
+        "polygon": 44,
+        "quad": 4,
+        "triangle": 1
+      },
+      "mad": 0.189,
+      "round": 59,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8475,
+      "entropy": 2.157,
+      "active_colors": 7,
+      "edge_density": 0.0406,
+      "shapes": 50,
+      "vocabulary": {
+        "polygon": 47,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.194,
+      "round": 60,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8501,
+      "entropy": 2.155,
+      "active_colors": 7,
+      "edge_density": 0.0405,
+      "shapes": 49,
+      "vocabulary": {
+        "polygon": 44,
+        "quad": 4,
+        "triangle": 1
+      },
+      "mad": 0.186,
+      "round": 61,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8502,
+      "entropy": 2.154,
+      "active_colors": 7,
+      "edge_density": 0.0403,
+      "shapes": 49,
+      "vocabulary": {
+        "polygon": 43,
+        "quad": 5,
+        "triangle": 1
+      },
+      "mad": 0.16,
+      "round": 62,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8498,
+      "entropy": 2.153,
+      "active_colors": 7,
+      "edge_density": 0.0401,
+      "shapes": 49,
+      "vocabulary": {
+        "polygon": 44,
+        "quad": 4,
+        "triangle": 1
+      },
+      "mad": 0.189,
+      "round": 63,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8517,
+      "entropy": 2.15,
+      "active_colors": 7,
+      "edge_density": 0.0399,
+      "shapes": 49,
+      "vocabulary": {
+        "polygon": 44,
+        "quad": 4,
+        "triangle": 1
+      },
+      "mad": 0.201,
+      "round": 64,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8478,
+      "entropy": 2.148,
+      "active_colors": 7,
+      "edge_density": 0.0397,
+      "shapes": 48,
+      "vocabulary": {
+        "polygon": 43,
+        "quad": 4,
+        "triangle": 1
+      },
+      "mad": 0.16,
+      "round": 65,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8463,
+      "entropy": 2.146,
+      "active_colors": 7,
+      "edge_density": 0.0396,
+      "shapes": 48,
+      "vocabulary": {
+        "polygon": 43,
+        "quad": 4,
+        "triangle": 1
+      },
+      "mad": 0.147,
+      "round": 66,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8464,
+      "entropy": 2.145,
+      "active_colors": 7,
+      "edge_density": 0.0397,
+      "shapes": 48,
+      "vocabulary": {
+        "polygon": 43,
+        "quad": 4,
+        "triangle": 1
+      },
+      "mad": 0.141,
+      "round": 67,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8445,
+      "entropy": 2.144,
+      "active_colors": 7,
+      "edge_density": 0.0394,
+      "shapes": 47,
+      "vocabulary": {
+        "polygon": 43,
+        "quad": 3,
+        "triangle": 1
+      },
+      "mad": 0.133,
+      "round": 68,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8416,
+      "entropy": 2.143,
+      "active_colors": 7,
+      "edge_density": 0.0394,
+      "shapes": 47,
+      "vocabulary": {
+        "polygon": 43,
+        "quad": 3,
+        "triangle": 1
+      },
+      "mad": 0.126,
+      "round": 69,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8421,
+      "entropy": 2.142,
+      "active_colors": 7,
+      "edge_density": 0.0392,
+      "shapes": 47,
+      "vocabulary": {
+        "polygon": 43,
+        "quad": 3,
+        "triangle": 1
+      },
+      "mad": 0.137,
+      "round": 70,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8396,
+      "entropy": 2.138,
+      "active_colors": 7,
+      "edge_density": 0.0393,
+      "shapes": 47,
+      "vocabulary": {
+        "polygon": 43,
+        "quad": 3,
+        "triangle": 1
+      },
+      "mad": 0.16,
+      "round": 71,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8387,
+      "entropy": 2.136,
+      "active_colors": 7,
+      "edge_density": 0.0392,
+      "shapes": 47,
+      "vocabulary": {
+        "polygon": 43,
+        "quad": 3,
+        "triangle": 1
+      },
+      "mad": 0.16,
+      "round": 72,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8369,
+      "entropy": 2.136,
+      "active_colors": 7,
+      "edge_density": 0.0392,
+      "shapes": 47,
+      "vocabulary": {
+        "polygon": 43,
+        "quad": 3,
+        "triangle": 1
+      },
+      "mad": 0.147,
+      "round": 73,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8375,
+      "entropy": 2.135,
+      "active_colors": 7,
+      "edge_density": 0.039,
+      "shapes": 47,
+      "vocabulary": {
+        "polygon": 43,
+        "quad": 3,
+        "triangle": 1
+      },
+      "mad": 0.133,
+      "round": 74,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8344,
+      "entropy": 2.136,
+      "active_colors": 7,
+      "edge_density": 0.0391,
+      "shapes": 47,
+      "vocabulary": {
+        "polygon": 43,
+        "quad": 3,
+        "triangle": 1
+      },
+      "mad": 0.123,
+      "round": 75,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8329,
+      "entropy": 2.136,
+      "active_colors": 7,
+      "edge_density": 0.039,
+      "shapes": 48,
+      "vocabulary": {
+        "polygon": 44,
+        "quad": 3,
+        "triangle": 1
+      },
+      "mad": 0.287,
+      "round": 76,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8329,
+      "entropy": 2.135,
+      "active_colors": 7,
+      "edge_density": 0.0389,
+      "shapes": 48,
+      "vocabulary": {
+        "polygon": 43,
+        "quad": 4,
+        "triangle": 1
+      },
+      "mad": 0.137,
+      "round": 77,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8295,
+      "entropy": 2.133,
+      "active_colors": 7,
+      "edge_density": 0.0388,
+      "shapes": 48,
+      "vocabulary": {
+        "polygon": 43,
+        "quad": 4,
+        "triangle": 1
+      },
+      "mad": 0.123,
+      "round": 78,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8294,
+      "entropy": 2.134,
+      "active_colors": 7,
+      "edge_density": 0.039,
+      "shapes": 48,
+      "vocabulary": {
+        "polygon": 44,
+        "quad": 3,
+        "triangle": 1
+      },
+      "mad": 0.2,
+      "round": 79,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8340,
+      "entropy": 2.132,
+      "active_colors": 7,
+      "edge_density": 0.0389,
+      "shapes": 48,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 4,
+        "triangle": 1,
+        "rectangle": 1
+      },
+      "mad": 0.186,
+      "round": 80,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8291,
+      "entropy": 2.13,
+      "active_colors": 7,
+      "edge_density": 0.0388,
+      "shapes": 46,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 3,
+        "triangle": 1
+      },
+      "mad": 0.154,
+      "round": 81,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8288,
+      "entropy": 2.129,
+      "active_colors": 7,
+      "edge_density": 0.0388,
+      "shapes": 46,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 3,
+        "triangle": 1
+      },
+      "mad": 0.134,
+      "round": 82,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8294,
+      "entropy": 2.129,
+      "active_colors": 7,
+      "edge_density": 0.0387,
+      "shapes": 46,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 3,
+        "triangle": 1
+      },
+      "mad": 0.121,
+      "round": 83,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8273,
+      "entropy": 2.129,
+      "active_colors": 7,
+      "edge_density": 0.0387,
+      "shapes": 46,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 3,
+        "triangle": 1
+      },
+      "mad": 0.079,
+      "round": 84,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8273,
+      "entropy": 2.127,
+      "active_colors": 7,
+      "edge_density": 0.0385,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.111,
+      "round": 85,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8274,
+      "entropy": 2.127,
+      "active_colors": 7,
+      "edge_density": 0.0386,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.076,
+      "round": 86,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8268,
+      "entropy": 2.126,
+      "active_colors": 7,
+      "edge_density": 0.0385,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.09,
+      "round": 87,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8260,
+      "entropy": 2.126,
+      "active_colors": 7,
+      "edge_density": 0.0386,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.09,
+      "round": 88,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8247,
+      "entropy": 2.125,
+      "active_colors": 7,
+      "edge_density": 0.0385,
+      "shapes": 46,
+      "vocabulary": {
+        "polygon": 43,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.089,
+      "round": 89,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8266,
+      "entropy": 2.124,
+      "active_colors": 7,
+      "edge_density": 0.0386,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.104,
+      "round": 90,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8258,
+      "entropy": 2.123,
+      "active_colors": 7,
+      "edge_density": 0.0385,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.114,
+      "round": 91,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8244,
+      "entropy": 2.123,
+      "active_colors": 7,
+      "edge_density": 0.0385,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.078,
+      "round": 92,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8245,
+      "entropy": 2.122,
+      "active_colors": 7,
+      "edge_density": 0.0384,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.093,
+      "round": 93,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8233,
+      "entropy": 2.12,
+      "active_colors": 7,
+      "edge_density": 0.0384,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.111,
+      "round": 94,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8224,
+      "entropy": 2.118,
+      "active_colors": 7,
+      "edge_density": 0.0383,
+      "shapes": 46,
+      "vocabulary": {
+        "polygon": 43,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.102,
+      "round": 95,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8223,
+      "entropy": 2.118,
+      "active_colors": 7,
+      "edge_density": 0.0384,
+      "shapes": 46,
+      "vocabulary": {
+        "polygon": 43,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.093,
+      "round": 96,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8241,
+      "entropy": 2.116,
+      "active_colors": 7,
+      "edge_density": 0.0383,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.09,
+      "round": 97,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8222,
+      "entropy": 2.116,
+      "active_colors": 7,
+      "edge_density": 0.0383,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.071,
+      "round": 98,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8222,
+      "entropy": 2.116,
+      "active_colors": 7,
+      "edge_density": 0.0384,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.078,
+      "round": 99,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8198,
+      "entropy": 2.116,
+      "active_colors": 7,
+      "edge_density": 0.0384,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.08,
+      "round": 100,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8190,
+      "entropy": 2.115,
+      "active_colors": 7,
+      "edge_density": 0.0384,
+      "shapes": 46,
+      "vocabulary": {
+        "polygon": 43,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.1,
+      "round": 101,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8191,
+      "entropy": 2.115,
+      "active_colors": 7,
+      "edge_density": 0.0384,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.072,
+      "round": 102,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8196,
+      "entropy": 2.114,
+      "active_colors": 7,
+      "edge_density": 0.0384,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.114,
+      "round": 103,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8231,
+      "entropy": 2.114,
+      "active_colors": 7,
+      "edge_density": 0.0385,
+      "shapes": 46,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 3,
+        "triangle": 1
+      },
+      "mad": 0.1,
+      "round": 104,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8209,
+      "entropy": 2.113,
+      "active_colors": 7,
+      "edge_density": 0.0384,
+      "shapes": 46,
+      "vocabulary": {
+        "polygon": 43,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.11,
+      "round": 105,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8204,
+      "entropy": 2.112,
+      "active_colors": 7,
+      "edge_density": 0.0384,
+      "shapes": 46,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 2
+      },
+      "mad": 0.104,
+      "round": 106,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8215,
+      "entropy": 2.11,
+      "active_colors": 7,
+      "edge_density": 0.0384,
+      "shapes": 46,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 2
+      },
+      "mad": 0.125,
+      "round": 107,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8198,
+      "entropy": 2.109,
+      "active_colors": 7,
+      "edge_density": 0.0384,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 41,
+        "quad": 3,
+        "triangle": 1
+      },
+      "mad": 0.094,
+      "round": 108,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8179,
+      "entropy": 2.108,
+      "active_colors": 7,
+      "edge_density": 0.0384,
+      "shapes": 44,
+      "vocabulary": {
+        "polygon": 41,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.078,
+      "round": 109,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8198,
+      "entropy": 2.107,
+      "active_colors": 7,
+      "edge_density": 0.0383,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.079,
+      "round": 110,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8199,
+      "entropy": 2.107,
+      "active_colors": 7,
+      "edge_density": 0.0383,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.089,
+      "round": 111,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8202,
+      "entropy": 2.107,
+      "active_colors": 7,
+      "edge_density": 0.0383,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.042,
+      "round": 112,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8196,
+      "entropy": 2.105,
+      "active_colors": 7,
+      "edge_density": 0.0381,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.066,
+      "round": 113,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8212,
+      "entropy": 2.105,
+      "active_colors": 7,
+      "edge_density": 0.0382,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.066,
+      "round": 114,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8209,
+      "entropy": 2.105,
+      "active_colors": 7,
+      "edge_density": 0.0381,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.055,
+      "round": 115,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8197,
+      "entropy": 2.105,
+      "active_colors": 7,
+      "edge_density": 0.0381,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.054,
+      "round": 116,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8215,
+      "entropy": 2.104,
+      "active_colors": 7,
+      "edge_density": 0.038,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.057,
+      "round": 117,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8199,
+      "entropy": 2.107,
+      "active_colors": 7,
+      "edge_density": 0.0381,
+      "shapes": 44,
+      "vocabulary": {
+        "polygon": 41,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.125,
+      "round": 118,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8225,
+      "entropy": 2.108,
+      "active_colors": 7,
+      "edge_density": 0.0382,
+      "shapes": 44,
+      "vocabulary": {
+        "polygon": 41,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.09,
+      "round": 119,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8256,
+      "entropy": 2.105,
+      "active_colors": 7,
+      "edge_density": 0.0381,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.123,
+      "round": 120,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8206,
+      "entropy": 2.103,
+      "active_colors": 7,
+      "edge_density": 0.038,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.096,
+      "round": 121,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8193,
+      "entropy": 2.108,
+      "active_colors": 7,
+      "edge_density": 0.0381,
+      "shapes": 44,
+      "vocabulary": {
+        "polygon": 41,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.142,
+      "round": 122,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8219,
+      "entropy": 2.104,
+      "active_colors": 7,
+      "edge_density": 0.0381,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 41,
+        "quad": 3,
+        "triangle": 1
+      },
+      "mad": 0.143,
+      "round": 123,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8177,
+      "entropy": 2.107,
+      "active_colors": 7,
+      "edge_density": 0.038,
+      "shapes": 44,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 3,
+        "triangle": 1
+      },
+      "mad": 0.136,
+      "round": 124,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8235,
+      "entropy": 2.109,
+      "active_colors": 7,
+      "edge_density": 0.0381,
+      "shapes": 44,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 3,
+        "triangle": 1
+      },
+      "mad": 0.079,
+      "round": 125,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8225,
+      "entropy": 2.106,
+      "active_colors": 7,
+      "edge_density": 0.0383,
+      "shapes": 44,
+      "vocabulary": {
+        "polygon": 41,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.107,
+      "round": 126,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8155,
+      "entropy": 2.105,
+      "active_colors": 7,
+      "edge_density": 0.0381,
+      "shapes": 44,
+      "vocabulary": {
+        "polygon": 41,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.062,
+      "round": 127,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8153,
+      "entropy": 2.104,
+      "active_colors": 7,
+      "edge_density": 0.0381,
+      "shapes": 44,
+      "vocabulary": {
+        "polygon": 41,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.05,
+      "round": 128,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8152,
+      "entropy": 2.103,
+      "active_colors": 7,
+      "edge_density": 0.0381,
+      "shapes": 44,
+      "vocabulary": {
+        "polygon": 41,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.076,
+      "round": 129,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8146,
+      "entropy": 2.103,
+      "active_colors": 7,
+      "edge_density": 0.0382,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.061,
+      "round": 130,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8156,
+      "entropy": 2.103,
+      "active_colors": 7,
+      "edge_density": 0.0381,
+      "shapes": 46,
+      "vocabulary": {
+        "polygon": 43,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.049,
+      "round": 131,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8149,
+      "entropy": 2.102,
+      "active_colors": 7,
+      "edge_density": 0.0381,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.042,
+      "round": 132,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8135,
+      "entropy": 2.102,
+      "active_colors": 7,
+      "edge_density": 0.0379,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.039,
+      "round": 133,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8150,
+      "entropy": 2.101,
+      "active_colors": 7,
+      "edge_density": 0.038,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.059,
+      "round": 134,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8131,
+      "entropy": 2.1,
+      "active_colors": 7,
+      "edge_density": 0.0378,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.052,
+      "round": 135,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8142,
+      "entropy": 2.099,
+      "active_colors": 7,
+      "edge_density": 0.0378,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.062,
+      "round": 136,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8128,
+      "entropy": 2.099,
+      "active_colors": 7,
+      "edge_density": 0.0377,
+      "shapes": 45,
+      "vocabulary": {
+        "polygon": 42,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.07,
+      "round": 137,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8119,
+      "entropy": 2.098,
+      "active_colors": 7,
+      "edge_density": 0.0377,
+      "shapes": 46,
+      "vocabulary": {
+        "polygon": 41,
+        "quad": 3,
+        "triangle": 2
+      },
+      "mad": 0.059,
+      "round": 138,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8098,
+      "entropy": 2.096,
+      "active_colors": 7,
+      "edge_density": 0.0376,
+      "shapes": 44,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 3,
+        "triangle": 1
+      },
+      "mad": 0.092,
+      "round": 139,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8082,
+      "entropy": 2.097,
+      "active_colors": 7,
+      "edge_density": 0.0377,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.093,
+      "round": 140,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8074,
+      "entropy": 2.096,
+      "active_colors": 7,
+      "edge_density": 0.0377,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.07,
+      "round": 141,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8062,
+      "entropy": 2.095,
+      "active_colors": 7,
+      "edge_density": 0.0375,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.054,
+      "round": 142,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8088,
+      "entropy": 2.095,
+      "active_colors": 7,
+      "edge_density": 0.0376,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.05,
+      "round": 143,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8081,
+      "entropy": 2.095,
+      "active_colors": 7,
+      "edge_density": 0.0375,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.045,
+      "round": 144,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8106,
+      "entropy": 2.096,
+      "active_colors": 7,
+      "edge_density": 0.0375,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.038,
+      "round": 145,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8071,
+      "entropy": 2.096,
+      "active_colors": 7,
+      "edge_density": 0.0374,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.044,
+      "round": 146,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8090,
+      "entropy": 2.095,
+      "active_colors": 7,
+      "edge_density": 0.0374,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.047,
+      "round": 147,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8072,
+      "entropy": 2.095,
+      "active_colors": 7,
+      "edge_density": 0.0374,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.035,
+      "round": 148,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8074,
+      "entropy": 2.094,
+      "active_colors": 7,
+      "edge_density": 0.0372,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.025,
+      "round": 149,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8052,
+      "entropy": 2.094,
+      "active_colors": 7,
+      "edge_density": 0.0372,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.034,
+      "round": 150,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8075,
+      "entropy": 2.093,
+      "active_colors": 7,
+      "edge_density": 0.0373,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.032,
+      "round": 151,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8068,
+      "entropy": 2.093,
+      "active_colors": 7,
+      "edge_density": 0.0373,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.032,
+      "round": 152,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8064,
+      "entropy": 2.093,
+      "active_colors": 7,
+      "edge_density": 0.0372,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.033,
+      "round": 153,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8065,
+      "entropy": 2.093,
+      "active_colors": 7,
+      "edge_density": 0.0373,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.03,
+      "round": 154,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8055,
+      "entropy": 2.093,
+      "active_colors": 7,
+      "edge_density": 0.0372,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.026,
+      "round": 155,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8057,
+      "entropy": 2.092,
+      "active_colors": 7,
+      "edge_density": 0.0371,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.034,
+      "round": 156,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8039,
+      "entropy": 2.091,
+      "active_colors": 7,
+      "edge_density": 0.0371,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.04,
+      "round": 157,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8061,
+      "entropy": 2.09,
+      "active_colors": 7,
+      "edge_density": 0.0371,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.047,
+      "round": 158,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8061,
+      "entropy": 2.09,
+      "active_colors": 7,
+      "edge_density": 0.0372,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.026,
+      "round": 159,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8064,
+      "entropy": 2.09,
+      "active_colors": 7,
+      "edge_density": 0.0372,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 39,
+        "quad": 3,
+        "triangle": 1
+      },
+      "mad": 0.025,
+      "round": 160,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8060,
+      "entropy": 2.089,
+      "active_colors": 7,
+      "edge_density": 0.0372,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.032,
+      "round": 161,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8059,
+      "entropy": 2.088,
+      "active_colors": 7,
+      "edge_density": 0.0371,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.037,
+      "round": 162,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8063,
+      "entropy": 2.088,
+      "active_colors": 7,
+      "edge_density": 0.0371,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.037,
+      "round": 163,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8049,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0371,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.028,
+      "round": 164,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8058,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0371,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.032,
+      "round": 165,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8035,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0371,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.029,
+      "round": 166,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8037,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0371,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.02,
+      "round": 167,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8045,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0371,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.02,
+      "round": 168,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8031,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0371,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.025,
+      "round": 169,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8026,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0372,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.009,
+      "round": 170,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8036,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0371,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.007,
+      "round": 171,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8029,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0372,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.009,
+      "round": 172,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8028,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0371,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.007,
+      "round": 173,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8027,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0372,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.007,
+      "round": 174,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8028,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0371,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.009,
+      "round": 175,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8024,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0372,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.007,
+      "round": 176,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8035,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0371,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.007,
+      "round": 177,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8029,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0372,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.009,
+      "round": 178,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8028,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0371,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.007,
+      "round": 179,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8027,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0372,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.007,
+      "round": 180,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8028,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0371,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.009,
+      "round": 181,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8024,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0372,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.007,
+      "round": 182,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8035,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0371,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.007,
+      "round": 183,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8029,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0372,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.009,
+      "round": 184,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8028,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0371,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.007,
+      "round": 185,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8027,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0372,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.007,
+      "round": 186,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8028,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0371,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.009,
+      "round": 187,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8024,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0372,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.007,
+      "round": 188,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8035,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0371,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.007,
+      "round": 189,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8029,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0372,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.009,
+      "round": 190,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8028,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0371,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.007,
+      "round": 191,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8027,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0372,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.007,
+      "round": 192,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8028,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0371,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.009,
+      "round": 193,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8024,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0372,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.007,
+      "round": 194,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8035,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0371,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.007,
+      "round": 195,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8029,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0372,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.009,
+      "round": 196,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8028,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0371,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.007,
+      "round": 197,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8027,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0372,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.007,
+      "round": 198,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8028,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0371,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.009,
+      "round": 199,
+      "dropped": 0
+    },
+    {
+      "jpeg_bytes": 8024,
+      "entropy": 2.087,
+      "active_colors": 7,
+      "edge_density": 0.0372,
+      "shapes": 43,
+      "vocabulary": {
+        "polygon": 40,
+        "quad": 2,
+        "triangle": 1
+      },
+      "mad": 0.007,
+      "round": 200,
+      "dropped": 0
+    }
+  ]
+}
